@@ -1,0 +1,72 @@
+{
+  "numeric__ca": {
+    "rank": 1,
+    "mean_abs_shap": 0.729,
+    "direction": "increases",
+    "correlation_with_shap": 1.0,
+    "summary": "Higher numeric__ca increases predicted risk (mean |SHAP|=0.729, \u2191 direction, rank #1)."
+  },
+  "numeric__oldpeak": {
+    "rank": 2,
+    "mean_abs_shap": 0.2693,
+    "direction": "increases",
+    "correlation_with_shap": 1.0,
+    "summary": "Higher numeric__oldpeak increases predicted risk (mean |SHAP|=0.269, \u2191 direction, rank #2)."
+  },
+  "categorical__cp_4.0": {
+    "rank": 3,
+    "mean_abs_shap": 0.2224,
+    "direction": "increases",
+    "correlation_with_shap": 1.0,
+    "summary": "Higher categorical__cp_4.0 increases predicted risk (mean |SHAP|=0.222, \u2191 direction, rank #3)."
+  },
+  "categorical__thal_3.0": {
+    "rank": 4,
+    "mean_abs_shap": 0.2066,
+    "direction": "decreases",
+    "correlation_with_shap": -1.0,
+    "summary": "Higher categorical__thal_3.0 decreases predicted risk (mean |SHAP|=0.207, \u2193 direction, rank #4)."
+  },
+  "numeric__thalach": {
+    "rank": 5,
+    "mean_abs_shap": 0.2008,
+    "direction": "decreases",
+    "correlation_with_shap": -1.0,
+    "summary": "Higher numeric__thalach decreases predicted risk (mean |SHAP|=0.201, \u2193 direction, rank #5)."
+  },
+  "categorical__thal_7.0": {
+    "rank": 6,
+    "mean_abs_shap": 0.1947,
+    "direction": "increases",
+    "correlation_with_shap": 1.0,
+    "summary": "Higher categorical__thal_7.0 increases predicted risk (mean |SHAP|=0.195, \u2191 direction, rank #6)."
+  },
+  "categorical__sex_1.0": {
+    "rank": 7,
+    "mean_abs_shap": 0.1517,
+    "direction": "increases",
+    "correlation_with_shap": 1.0,
+    "summary": "Higher categorical__sex_1.0 increases predicted risk (mean |SHAP|=0.152, \u2191 direction, rank #7)."
+  },
+  "categorical__sex_0.0": {
+    "rank": 8,
+    "mean_abs_shap": 0.1516,
+    "direction": "decreases",
+    "correlation_with_shap": -1.0,
+    "summary": "Higher categorical__sex_0.0 decreases predicted risk (mean |SHAP|=0.152, \u2193 direction, rank #8)."
+  },
+  "categorical__slope_2.0": {
+    "rank": 9,
+    "mean_abs_shap": 0.1229,
+    "direction": "increases",
+    "correlation_with_shap": 1.0,
+    "summary": "Higher categorical__slope_2.0 increases predicted risk (mean |SHAP|=0.123, \u2191 direction, rank #9)."
+  },
+  "categorical__exang_1.0": {
+    "rank": 10,
+    "mean_abs_shap": 0.1132,
+    "direction": "increases",
+    "correlation_with_shap": 1.0,
+    "summary": "Higher categorical__exang_1.0 increases predicted risk (mean |SHAP|=0.113, \u2191 direction, rank #10)."
+  }
+}

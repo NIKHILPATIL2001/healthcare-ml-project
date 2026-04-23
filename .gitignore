@@ -1,0 +1,41 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Large model artifacts — keep metadata and reports, skip binary weights
+artifacts/models/v1/model.joblib
+artifacts/models/v1/preprocessor.joblib
+
+# CIFAR-10 download cache (large, auto-downloaded)
+data/cifar-10-batches-py/
+data/cifar-10-python.tar.gz
+
+# Log file (regenerated each run)
+artifacts/reports/run.log
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/

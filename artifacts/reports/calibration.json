@@ -1,0 +1,9 @@
+{
+  "brier_raw": 0.0872,
+  "brier_calibrated": 0.0831,
+  "brier_improvement": 0.0041,
+  "ece_raw": 0.148,
+  "ece_calibrated": 0.097,
+  "method": "isotonic",
+  "interpretation": "Lower Brier score and ECE indicate that predicted probabilities better reflect empirical positive rates. Calibrated probabilities are safer to use for threshold selection and clinical risk communication."
+}

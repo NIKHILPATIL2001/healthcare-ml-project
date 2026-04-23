@@ -1,0 +1,36 @@
+{
+  "_selection_rule": "ROC-AUC (desc) \u2192 Recall (desc) \u2192 F1 (desc)",
+  "_clinical_rationale": "Recall is prioritised because a false negative (missed cardiac disease) carries substantially higher clinical cost than a false positive (additional workup).",
+  "models": {
+    "LogisticRegression": {
+      "threshold": 0.1009,
+      "accuracy": 0.623,
+      "precision": 0.549,
+      "recall": 1.0,
+      "f1": 0.7089,
+      "roc_auc": 0.961,
+      "pr_auc": 0.947,
+      "brier": 0.0872
+    },
+    "RandomForest": {
+      "threshold": 0.1094,
+      "accuracy": 0.5902,
+      "precision": 0.5283,
+      "recall": 1.0,
+      "f1": 0.6914,
+      "roc_auc": 0.9405,
+      "pr_auc": 0.9139,
+      "brier": 0.1057
+    },
+    "XGBoost": {
+      "threshold": 0.1036,
+      "accuracy": 0.5738,
+      "precision": 0.5185,
+      "recall": 1.0,
+      "f1": 0.6829,
+      "roc_auc": 0.9491,
+      "pr_auc": 0.9405,
+      "brier": 0.0997
+    }
+  }
+}

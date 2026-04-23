@@ -1,0 +1,25 @@
+{
+  "model_class": "LogisticRegression",
+  "version": "v1",
+  "training_date": "2026-04-23T13:19:53.483330+00:00",
+  "git_sha": "unknown",
+  "sklearn_version": "1.8.0",
+  "random_seed": 42,
+  "selection_rule": "ROC-AUC (desc) \u2192 Recall (desc) \u2192 F1 (desc)",
+  "calibration_method": "isotonic",
+  "test_metrics": {
+    "threshold": 0.111,
+    "accuracy": 0.623,
+    "precision": 0.549,
+    "recall": 1.0,
+    "f1": 0.7089,
+    "roc_auc": 0.961,
+    "pr_auc": 0.947,
+    "brier": 0.0872
+  },
+  "artifact_paths": {
+    "model": "/Users/nikhilpatil/Sainus/artifacts/models/v1/model.joblib",
+    "preprocessor": "/Users/nikhilpatil/Sainus/artifacts/models/v1/preprocessor.joblib",
+    "feature_names": "/Users/nikhilpatil/Sainus/artifacts/models/v1/feature_names.json"
+  }
+}
